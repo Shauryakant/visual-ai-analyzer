@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Visual AI Activity Agent</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Visual AI Agent</h1>
+      <label class="switch">
+        <input type="checkbox" id="toggle" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <p id="status" class="status">Monitoring is off</p>
+
+    <button id="captureNow" class="secondary-btn">Capture now</button>
+
+    <h2>Recent activity</h2>
+    <ul id="activityList" class="activity-list">
+      <li class="empty">No activity yet</li>
+    </ul>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
