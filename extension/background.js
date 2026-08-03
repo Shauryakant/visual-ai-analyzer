@@ -6,7 +6,7 @@
 //   3. Attach tab metadata (url, title) and a device id
 //   4. POST the payload to the backend for AI analysis + storage
 
-const BACKEND_URL = "http://localhost:4000"; // change to your deployed backend
+const BACKEND_URL = "https://visual-ai-analyzer.onrender.com"; 
 const CAPTURE_INTERVAL_MINUTES = 1; // chrome.alarms minimum granularity is 1 min
 const ALARM_NAME = "visual-ai-capture";
 

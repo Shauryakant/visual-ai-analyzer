@@ -1,4 +1,4 @@
-const BACKEND_URL = "http://localhost:4000";
+const BACKEND_URL = "https://visual-ai-analyzer.onrender.com";
 
 const toggle = document.getElementById("toggle");
 const statusEl = document.getElementById("status");
