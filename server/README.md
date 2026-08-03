@@ -24,7 +24,12 @@ cp .env.example .env
 npm run dev
 ```
 
-Server starts at `http://localhost:4000`.
+Server starts at `http://localhost:4000` by default.
+
+### 🌐 Live Production Deployment
+- **Deployed Backend URL**: `https://visual-ai-analyzer.onrender.com`
+- **Health Check**: `https://visual-ai-analyzer.onrender.com/health`
+
 
 ---
 
