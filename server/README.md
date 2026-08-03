@@ -3,7 +3,7 @@
 ```bash
 cd server
 npm install
-cp .env.example .env   # fill in MONGODB_URI and ANTHROPIC_API_KEY
+cp .env.example .env   # fill in MONGODB_URI and GROQ_API_KEY
 npm run dev            # or: npm start
 ```
 
@@ -21,6 +21,6 @@ The server listens on `http://localhost:4000` by default.
 ## Notes
 
 - Requires a MongoDB instance (local `mongod` or a hosted URI, e.g. MongoDB Atlas free tier).
-- Requires an `ANTHROPIC_API_KEY` for the vision analysis step (`services/visionAnalyzer.js`).
+- Requires a `GROQ_API_KEY` for the vision analysis step (`services/visionAnalyzer.js`).
 - Screenshots are analyzed and then discarded — only the AI-generated summary
   and category are written to the database.
