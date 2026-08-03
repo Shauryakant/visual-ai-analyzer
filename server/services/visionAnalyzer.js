@@ -14,10 +14,6 @@ const VALID_CATEGORIES = [
   "other",
 ];
 
-/**
- * Splits a data URL like "data:image/jpeg;base64,/9j/4AAQ..." into
- * { mediaType, base64 }.
- */
 function parseDataUrl(dataUrl) {
   const match = /^data:(image\/\w+);base64,(.*)$/.exec(dataUrl);
   if (!match) throw new Error("Invalid screenshot data URL");
@@ -64,7 +60,9 @@ Respond with ONLY a JSON object (no markdown, no preamble) in this exact shape:
 
   return {
     summary: parsed.summary || "",
-    category: VALID_CATEGORIES.includes(parsed.category) ? parsed.category : "other",
+    category: VALID_CATEGORIES.includes(parsed.category)
+      ? parsed.category
+      : "other",
   };
 }
 

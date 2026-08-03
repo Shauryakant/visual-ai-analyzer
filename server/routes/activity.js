@@ -3,8 +3,6 @@ const Activity = require("../models/Activity");
 const { analyzeScreenshot } = require("../services/visionAnalyzer");
 
 const router = express.Router();
-
-// POST /api/activity — receive a screenshot + tab metadata, analyze, persist
 router.post("/", async (req, res) => {
   try {
     const { deviceId, url, title, timestamp, screenshot } = req.body;
