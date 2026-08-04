@@ -11,10 +11,6 @@ A real-time, privacy-focused activity monitoring system consisting of a **Chrome
 
 > 🎥 **Video Demo**: Watch the Chrome Extension and Express + Groq AI backend in action.
 > 
-> 💡 **Tip to avoid Git file size restrictions**: 
-> - **Method A (No Git Bloat)**: Drag and drop your `.mp4` file directly into GitHub's web editor when editing `README.md` online. GitHub uploads it to its CDN assets without increasing your repository clone size!
-> - **Method B (Loom / YouTube / Drive)**: Upload to Loom, YouTube, or Google Drive and paste the video link here.
-> - **Method C (Compressed GIF / MP4)**: Compress your video clip to < 10 MB (e.g. `demo.mp4` or `demo.gif`) and commit it directly to the repository.
 
 ---
 
